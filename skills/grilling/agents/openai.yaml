@@ -1,0 +1,7 @@
+interface:
+  display_name: "Grilling"
+  short_description: "Stress-test a direction and resolve key decisions"
+  default_prompt: "Use $grilling to stress-test this direction and resolve the remaining decisions before implementation."
+
+policy:
+  allow_implicit_invocation: true
